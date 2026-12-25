@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.kiwiproject</groupId>
         <artifactId>kiwi-parent</artifactId>
-        <version>3.0.47</version>
+        <version>3.0.48</version>
     </parent>
 
     <artifactId>dropwizard-elk-appender</artifactId>
@@ -31,7 +31,7 @@
         <dropwizard-config-providers.version>3.0.4</dropwizard-config-providers.version>
         <kiwi.version>5.5.0</kiwi.version>
         <kiwi-test.version>4.4.0</kiwi-test.version>
-        <kiwi-bom.version>3.3.7</kiwi-bom.version>
+        <kiwi-bom.version>3.3.8</kiwi-bom.version>
 
         <!-- Sonar Properties -->
         <sonar.projectKey>kiwiproject_dropwizard-elk-appender</sonar.projectKey>
